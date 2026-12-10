@@ -3,7 +3,6 @@
 An expected-goals (xG) model trained on ~38,700 real shots from the 2015/16 season of Europe's top 5 leagues, deployed as a static website. The trained model is exported to JavaScript and runs live in the browser (no server needed).
 
 **Live Demo:**
-- **Render:** [https://fraginx.onrender.com/](https://fraginx.onrender.com/)
 - **Netlify:** [https://lovely-paprenjak-040347.netlify.app/](https://lovely-paprenjak-040347.netlify.app/)
 
 ## Website features
