@@ -27,25 +27,25 @@ Evaluated on 20% of matches held out from training (split by match to avoid leak
 
 ## Project structure
 
-\`\`\`
+```
 docs/            the website: index.html, css/style.css, js/app.js, js/features.js, js/xg.js, js/data.js, js/matches.js, fonts/
 data_prep.py     downloads StatsBomb data, builds shots / matches / player tables
 train_xg.py      trains, tunes (grouped CV) and benchmarks the gradient-boosting model
 export_site.py   exports the model and tables to docs/data.js
-xg_utils.py     shot geometry helpers
+xg_utils.py      shot geometry helpers
 data/            processed CSV files
-\`\`\`
+```
 
 ## Run locally
 
-Open \`docs/index.html\` in a browser. To rebuild from scratch:
+Open `docs/index.html` in a browser. To rebuild from scratch:
 
-\`\`\`bash
+```bash
 pip install -r requirements.txt
 python data_prep.py      # downloads raw data (large)
 python train_xg.py       # trains the model
 python export_site.py    # regenerates docs/js/data.js and docs/js/matches.js (also refreshes the fixtures snapshot)
-\`\`\`
+```
 
 ## Tech
 
